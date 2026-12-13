@@ -1,2 +1,25 @@
-# editorial-slide-design
-Editorial design workflow for Chinese-language presentations and study decks
+# Editorial Slide Design
+
+中文 PPT 设计 Skill。适合复习札记、政策速读、研究简报等场景。目标是**第一眼看见结论，第二眼读全必要信息**，而不是把每页套成同一模板。
+
+## 能解决什么
+
+- 标题一直在说「接下来怎么看」，却没说清这一页的内容。
+- 字不多，读起来却乱：字号、色块和配图在抢同一个视觉焦点。
+- 数字的单位、口径或例外条件找不到，或排版暗示了不存在的对应关系。
+- 照片像贴在空白位置，没能参与构图。
+- 自测翻页后，找不到刚才那题的答案。
+
+## 使用
+
+将整个 `editorial-slide-design` 目录作为一个 Skill 交给支持 `SKILL.md` 的代理。Codex 用户可参考[官方 Skills 文档](https://developers.openai.com/codex/skills)，加载后用 `$editorial-slide-design` 调用。
+
+示例：用这个 Skill 检查第 3 页。文字和信息量不变，改善主次、图文关系与注释位置。先给出判断，再修改已授权的页面。
+
+- [SKILL.md](SKILL.md)：设计和修改流程。
+- [案例复盘](references/casebook.md)：把实际失败样式变成可复用的改法。
+- [检查与参考](references/review.md)：缩略图、扫读、正常尺寸和交付验收。
+
+## 许可
+
+仓库内的原创文字和方法按 [MIT](LICENSE) 开放。外部链接指向参考材料，其内容不在本仓库的许可范围内。仓库不分发参考照片、字体或私人演示稿。
